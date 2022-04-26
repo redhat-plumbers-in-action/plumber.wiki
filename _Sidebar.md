@@ -4,3 +4,8 @@
 
 - [Home](./Home)
 - [Configuration](./Configuration)
+  - [Example](./Configuration#example)
+  - [package](./Configuration#package)
+  - [config](./Configuration#config)
+  - [rules](./Configuration#rules)
+  
